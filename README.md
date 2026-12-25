@@ -1,4 +1,4 @@
-# Quà Giáng Sinh cho Đại gia đình ông bà cụ Cố Nhật 🎄
+# Quà Giáng Sinh cho Đại gia đình ông bà Cố Nhật 🎄
 
 Trang quà Giáng Sinh một file `index.html`:
 
@@ -25,7 +25,7 @@ https://mrtxda.github.io/giang-sinh-dai-gia-dinh-cu-co-nhat/
 Không cần sửa code, gắn thêm tham số vào cuối link:
 
 ```
-?to=Đại gia đình ông bà cụ Cố Nhật&from=Trung&m1=Câu chúc 1&m2=Câu chúc 2&m3=Câu chúc 3&m4=Câu chúc 4&m5=Câu chúc 5&m6=Câu chúc 6
+?to=Đại gia đình ông bà Cố Nhật&from=Trung&m1=Câu chúc 1&m2=Câu chúc 2&m3=Câu chúc 3&m4=Câu chúc 4&m5=Câu chúc 5&m6=Câu chúc 6
 ```
 
 - `to`: người nhận (hiện trên thiệp và chữ ký)

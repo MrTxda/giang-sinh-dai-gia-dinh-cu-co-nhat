@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Quà Giáng Sinh cho Đại gia đình ông bà cụ Cố Nhật</title>
-<meta name="description" content="Thiệp Giáng Sinh và món quà đường hầm chữ đổi màu gửi Đại gia đình Công giáo ông bà cụ Cố Nhật, kính chúc Chúa Hài Đồng ban bình an cho cả nhà.">
+<title>Quà Giáng Sinh cho Đại gia đình ông bà Cố Nhật</title>
+<meta name="description" content="Thiệp Giáng Sinh và món quà đường hầm chữ đổi màu gửi Đại gia đình Công giáo ông bà Cố Nhật, tưởng nhớ ông bà và kính chúc Chúa Hài Đồng ban bình an cho con cháu.">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   html, body { width:100%; height:100%; overflow:hidden; background:#050914; }
@@ -161,23 +161,23 @@
       <div class="stars-deco">✦ ✦ ✦</div>
       <div class="tree">🎄</div>
       <h1>Giáng Sinh<br>An Lành</h1>
-      <div class="to" id="cardTo">Thiệp gửi Đại gia đình ông bà cụ Cố Nhật</div>
-      <div class="names">Đại gia đình Công giáo<br>Con cháu chắt sum vầy bên Chúa Hài Đồng</div>
+      <div class="to" id="cardTo">Thiệp gửi Đại gia đình ông bà Cố Nhật</div>
+      <div class="names">Đại gia đình Công giáo<br>Tưởng nhớ ông bà, con cháu sum vầy bên Chúa Hài Đồng</div>
       <div class="tap-hint">Chạm vào thiệp để mở</div>
     </div>
     <div class="card-face card-back">
       <div class="deco">🎅 ✨ 🎁</div>
-      <h2>Kính gửi ông bà cụ Cố Nhật<br>và đại gia đình thân yêu</h2>
+      <h2>Kính gửi đại gia đình ông bà Cố Nhật<br>thân yêu</h2>
       <p class="letter">
-        Mùa Giáng Sinh này, con kính chúc <b>ông bà cụ Cố Nhật</b> và
-        <b>đại gia đình Công giáo</b> mình luôn được <b>Chúa Hài Đồng ban bình an</b>,
-        mạnh khỏe, ấm áp và sum vầy bên nhau.<br>
-        Tạ ơn Chúa đã gìn giữ ông bà cụ là <b>cội nguồn đức tin</b> của cả nhà,
-        để con cháu chắt lớn lên trong yêu thương và lòng kính Chúa.<br>
-        Nguyện xin <b>Thánh Gia Thất</b> che chở từng gia đình nhỏ,
-        cho anh chị em luôn hiệp nhất, các con các cháu ngoan hiền, học giỏi,
-        và cả nhà mãi là một mái ấm đức tin.<br>
-        Chỉ cần cả nhà quây quần bên máng cỏ, đã là món quà lớn nhất rồi.
+        Mùa Giáng Sinh này, <b>đại gia đình Công giáo ông bà Cố Nhật</b> mình
+        cùng <b>tưởng nhớ ông bà</b> và kính chúc nhau được
+        <b>Chúa Hài Đồng ban bình an</b>, mạnh khỏe, ấm áp, sum vầy bên nhau.<br>
+        Tạ ơn Chúa đã ban cho cả nhà ông bà là <b>cội nguồn đức tin</b>,
+        để lại cho con cháu chắt một mái ấm yêu thương và lòng kính Chúa.<br>
+        Nguyện xin Chúa sớm đón <b>linh hồn ông bà</b> về hưởng hạnh phúc Nước Trời,
+        và xin <b>Thánh Gia Thất</b> che chở từng gia đình nhỏ,
+        cho anh chị em luôn hiệp nhất, các con các cháu ngoan hiền, học giỏi.<br>
+        Chỉ cần cả nhà quây quần bên máng cỏ, nhớ về ông bà, đã là món quà lớn nhất rồi.
       </p>
       <div class="sign">Kính chúc Giáng Sinh an lành!<br>— Con cháu kính gửi —</div>
       <button id="openBtn">Mở quà xem chương trình 🎁</button>
@@ -208,27 +208,28 @@
 
   /* ===== Nội dung quà (đổi nhanh qua link: ?to=...&from=...&m1=...&m6=...) ===== */
   var params = new URLSearchParams(location.search);
-  var TO   = params.get("to")   || "Đại gia đình ông bà cụ Cố Nhật";
+  var TO   = params.get("to")   || "Đại gia đình ông bà Cố Nhật";
   var FROM = params.get("from") || "Con cháu";
   var DEFAULT_MESSAGES = [
     "Giáng Sinh an lành nhé " + TO,
-    "Kính chúc ông bà cụ Cố Nhật mạnh khỏe, bình an trong Chúa",
-    "Tạ ơn Chúa đã gìn giữ ông bà cụ là cội nguồn đức tin của cả nhà",
+    "Tưởng nhớ ông bà Cố Nhật, cội nguồn đức tin của cả nhà",
+    "Tạ ơn Chúa đã ban cho chúng con ông bà hiền hậu, đạo đức",
     "Nguyện Chúa Hài Đồng ban bình an cho đại gia đình mình",
+    "Xin Chúa sớm đón linh hồn ông bà về hưởng hạnh phúc Nước Trời",
     "Xin Thánh Gia Thất che chở từng gia đình nhỏ của chúng con",
     "Chúc anh chị em luôn hiệp nhất, yêu thương, đùm bọc nhau",
     "Chúc các con, các cháu ngoan hiền, học giỏi, kính Chúa yêu người",
-    "Mong ông bà cụ an khang, trường thọ, nhiều niềm vui bên con cháu",
+    "Ông bà tuy xa, tình thương và đức tin để lại vẫn ở cùng con cháu",
     "Đại gia đình Công giáo mình mãi vững tin, vững lòng cậy trông",
     "Các cháu là niềm vui, là tương lai của cả nhà",
     "Mỗi ngày bên nhau đều là hồng ân Chúa ban",
     "Dù đi đâu, lòng vẫn hướng về nhà mình và về Chúa",
     "Chúc cả nhà một mùa Noel thánh thiện, hạnh phúc, sum vầy",
     "Mong nhà mình luôn đầy ắp tiếng cười và lời kinh tối",
-    "Xin Mẹ Maria cầu bầu cho ông bà cụ và cả đại gia đình",
+    "Xin Mẹ Maria cầu bầu cho linh hồn ông bà và cả đại gia đình",
     "Các con, các cháu luôn cười thật tươi nhé",
     "Đại gia đình mình thương nhau thật nhiều trong tình Chúa",
-    "Kính chúc ông bà cụ và cả nhà Giáng Sinh an lành, Năm Mới bình an"
+    "Kính chúc cả nhà Giáng Sinh an lành, Năm Mới bình an"
   ];
   var customMessages = ["m1","m2","m3","m4","m5","m6"]
     .map(function (k) { return params.get(k); })
